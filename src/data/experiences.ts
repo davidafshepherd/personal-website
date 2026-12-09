@@ -26,7 +26,7 @@ const experiences: Experience[] = [
       "Reviewed code and approved 20+ PRs for the team, which consists entirely of senior, staff and principal level.",
     ],
     skills: ["CI/CD", "Git", "Docker", "Next.js", "REST APIs", "GCP", "Prompt Engineering"],
-    link: "https://courses.spotify.com/home",
+    link: "https://newsroom.spotify.com/",
   },
   {
     title: "Spring Intern",
@@ -38,7 +38,7 @@ const experiences: Experience[] = [
     highlights: [
       "Attended talks and workshops on banking technology, gaining exposure to the agile methodology and TDD.",
       "Worked with 4 interns to boost engagement for Dorset's Disability Charity, benefitting 2,000+ people annually.",
-      "Built a prototype using HTML5, CSS and Flask to promote charity fundraising through scoreboards and rewards.",
+      "Built a prototype using Flask, HTML5 and CSS to promote charity fundraising through scoreboards and rewards.",
     ],
     skills: ["Git", "HTML5", "CSS", "Python", "Flask", "Agile Methodology", "Test-Driven Development"],
     link: "https://www.jpmorganchase.com",
