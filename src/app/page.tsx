@@ -30,8 +30,7 @@ const PROJECT_CATEGORIES = [
   {key: "networking-protocols", title: "Networking & Protocols"},
   { key: "java", title: "Java" },
   { key: "python-ml", title: "Python / Machine Learning" },
-  { key: "web-mobile", title: "Web / Mobile Development" },
-  { key: "unity-csharp", title: "Unity / C#" },
+  { key: "game-dev", title: "Game Development" },
 ];
 
 

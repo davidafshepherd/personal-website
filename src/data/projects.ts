@@ -11,15 +11,6 @@ export type Project = {
 
 const projects: Project[] = [
   {
-    slug: "newsdesk",
-    name: "Newsdesk",
-    category: "recent",
-    length: "July 2026 - Present",
-    description: "A news discovery platform that recommends news articles based on user interests and visualises related stories through an interactive article network. ##Note that the repo is private as the project is still ongoing.##",
-    stack: ["TypeScript", "React", "Tailwind CSS", "Java", "Spring Boot", "jOOQ", "PostgreSQL", "Redis", "JUnit 5", "Docker", "AWS"],
-    link: "https://github.com/davidafshepherd/newsdesk",
-  },
-  {
     slug: "web-server",
     name: "Web Server",
     category: "networking-protocols",
@@ -40,30 +31,11 @@ const projects: Project[] = [
   {
     slug: "midas-core",
     name: "Midas Core",
-    category: "recent",
+    category: "java",
     length: "July 2026 - July 2026",
     description: "The Midas system is a high-profile initiative responsible for processing financial transactions at scale. This project focuses on Midas Core, the service responsible for receiving, validating and recording the financial transactions. Completed as part of the JPMC Advanced Software Engineering Forage program.",
     stack: ["Java","Spring Boot", "Apache Kafka", "Spring Data JPA", "H2 Database", "Apache Maven"],
     link: "https://github.com/davidafshepherd/midas-core",
-  },
-  {
-    slug: "personal-trainer-app",
-    name: "Personal Trainer App",
-    category: "web-mobile",
-    length: "March 2026 - May 2026",
-    description: "A mobile personal training prototype that enables trainers to create workouts, manage trainees and track progress, while allowing trainees to schedule sessions, complete exercises and monitor fitness goals. Features include role-based accounts, multimedia guidance, workout analytics, notifications and cloud database integration.",
-    stack: ["Android Studio", "Kotlin", "Jetpack Compose", "Material Design 3", "Firebase", "JUnit 4", "MockK", "Gradle"],
-    link: "https://github.com/davidafshepherd/personal-trainer-app",
-  },
-  {
-    slug: "sports-centre-app",
-    name: "Sports Centre App",
-    category: "web-mobile",
-    length: "March 2026 - May 2026",
-    description: "A full-stack sports centre booking platform with social authentication and cloud deployment that enables members to reserve facilities, manage bookings, find activity partners and report equipment faults. The system also provides staff and administrators with tools for facility management and booking approval.",
-    image: "/sports-centre-app.png",
-    stack: ["TypeScript", "Next.js", "Tailwind CSS", "Zod", "Firebase", "Jest", "GitHub Actions", "Azure"],
-    link: "https://github.com/davidafshepherd/sports-centre-app",
   },
   {
     slug: "smartcart-v3",
@@ -124,7 +96,7 @@ const projects: Project[] = [
   {
     slug: "the-thiefs-gamble",
     name: "The Thief's Gamble",
-    category: "unity-csharp",
+    category: "game-dev",
     length: "November 2024 - January 2025",
     description: "A decision-driven third-person adventure game where a player embarks on a medieval-themed quest, shaping their fate through choices and consequences.",
     image: "/the-thiefs-gamble.png",
@@ -134,7 +106,7 @@ const projects: Project[] = [
   {
     slug: "the-polygon-dead",
     name: "The Polygon Dead",
-    category: "unity-csharp",
+    category: "game-dev",
     length: "October 2024 - November 2024",
     description: "A third-person zombie shooter where a player battles waves of relentless zombies. Features multiple rooms, each introducing new challenges and enemy spawns.",
     image: "/the-polygon-dead.png",
