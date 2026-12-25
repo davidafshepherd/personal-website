@@ -25,7 +25,6 @@ const EXPERIENCE_CATEGORIES = [
 
 // Project categories.
 const PROJECT_CATEGORIES = [
-  { key: "recent", title: "Recent Projects" },
   { key: "university", title: "University Projects" },
   {key: "networking-protocols", title: "Networking & Protocols"},
   { key: "java", title: "Java" },
