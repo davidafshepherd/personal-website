@@ -171,7 +171,7 @@ const projects: Project[] = [
   {
     slug: "tetrecs",
     name: "Tetrecs",
-    category: "java",
+    category: "game-dev",
     length: "March 2023 - April 2023",
     description: "A creative twist on Tetris featuring zero gravity and a multiplayer mode for a fresh strategic experience.",
     image: "/tetrecs.png",
@@ -186,6 +186,16 @@ const projects: Project[] = [
     description: "A simulator that recreates the sound of an orchestra performing a given composition, blending musical modelling and procedural audio generation.",
     stack: ["Java"],
     link: "https://github.com/davidafshepherd/orchestra-simulator",
+  },
+  {
+    slug: "race-against-time",
+    name: "Race Against Time",
+    category: "game-dev",
+    length: "September 2021 - February 2022",
+    description: "A fast-paced racing game where a player strives to beat their own lap record. Features both a single-player mode and a mode with AI-controlled opponents.",
+    image: "/race-against-time.png",
+    stack: ["C#", "Unity"],
+    link: "https://github.com/davidafshepherd/race-against-time",
   },
 ];
 
